@@ -8,7 +8,6 @@
       <sparkle:version>43</sparkle:version>
       <sparkle:shortVersionString>0.5.0-poc.41</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[검사 완료 알림이 떠 있을 때 ‘전체 적용’을 누르면 문구가 고쳐졌는데도 오류 알림이 뜨던 문제를 수정했어요.]]></description>
       <enclosure url="https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d43/ZaritalkCopyCheck-d43.zip" length="101205945" type="application/octet-stream" sparkle:edSignature="K1cG++9tHhsXVQ4NR3jLAaBd/pvFNHQgKa/6IVMulU/2lEidSEklsFkXwajRDIuX+EJIe7Fmv3gAx94nt92JBA=="/>
       <sparkle:deltas>
