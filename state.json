@@ -1,8 +1,30 @@
 {
   "schemaVersion": 1,
-  "lastDeploy": 42,
+  "lastDeploy": 43,
   "criticalFloor": null,
   "items": [
+    {
+      "deployNumber": 43,
+      "version": "0.5.0-poc.41",
+      "revision": "32360025be9374de6a17d89ae5622f98eb83a9b6",
+      "notes": "검사 완료 알림이 떠 있을 때 ‘전체 적용’을 누르면 문구가 고쳐졌는데도 오류 알림이 뜨던 문제를 수정했어요.",
+      "channel": "beta",
+      "publishedAt": "2026-12-07T06:17:08.852Z",
+      "archive": {
+        "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d43/ZaritalkCopyCheck-d43.zip",
+        "edSignature": "K1cG++9tHhsXVQ4NR3jLAaBd/pvFNHQgKa/6IVMulU/2lEidSEklsFkXwajRDIuX+EJIe7Fmv3gAx94nt92JBA==",
+        "length": 101205945
+      },
+      "deltas": [
+        {
+          "from": 42,
+          "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d43/ZaritalkCopyCheck-d42-d43.delta",
+          "edSignature": "I8z+Nm+FiJcmjlgCsavobcLC8WdtSv2lXYgsz3C+Pi0r6VVqyZ/aBOHIA/EsVG0LgtF4iUBQT2KBlg3UF1gZAA==",
+          "length": 52850
+        }
+      ],
+      "appSubmission": "42c61c58-b2de-4929-8c49-e93c5c6af717"
+    },
     {
       "deployNumber": 42,
       "version": "0.5.0-poc.40",
