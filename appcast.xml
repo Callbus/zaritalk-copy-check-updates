@@ -8,7 +8,6 @@
       <sparkle:version>44</sparkle:version>
       <sparkle:shortVersionString>0.5.0-poc.42</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[이제 검수 탭에서 설정을 펼쳐 둬도 하단의 ‘전체 적용’과 ‘전체 원문 유지’ 버튼이 계속 보여요.]]></description>
       <enclosure url="https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d44/ZaritalkCopyCheck-d44.zip" length="101192938" type="application/octet-stream" sparkle:edSignature="2SU6NGbvk+qhng8otK2DwfWl4eIU7y3koPBKUYxrijtu0tL8zlpG4oDPXJwsiRSV1hjAOE7hxT10Vi3qcJALCw=="/>
       <sparkle:deltas>

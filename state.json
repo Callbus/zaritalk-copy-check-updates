@@ -8,7 +8,7 @@
       "version": "0.5.0-poc.42",
       "revision": "bc96f534533062dbf714a49f2db421a8b120714c",
       "notes": "이제 검수 탭에서 설정을 펼쳐 둬도 하단의 ‘전체 적용’과 ‘전체 원문 유지’ 버튼이 계속 보여요.",
-      "channel": "beta",
+      "channel": null,
       "publishedAt": "2026-12-17T00:44:48.744Z",
       "archive": {
         "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d44/ZaritalkCopyCheck-d44.zip",
