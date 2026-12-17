@@ -1,8 +1,30 @@
 {
   "schemaVersion": 1,
-  "lastDeploy": 43,
+  "lastDeploy": 44,
   "criticalFloor": null,
   "items": [
+    {
+      "deployNumber": 44,
+      "version": "0.5.0-poc.42",
+      "revision": "bc96f534533062dbf714a49f2db421a8b120714c",
+      "notes": "이제 검수 탭에서 설정을 펼쳐 둬도 하단의 ‘전체 적용’과 ‘전체 원문 유지’ 버튼이 계속 보여요.",
+      "channel": "beta",
+      "publishedAt": "2026-12-17T00:44:48.744Z",
+      "archive": {
+        "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d44/ZaritalkCopyCheck-d44.zip",
+        "edSignature": "2SU6NGbvk+qhng8otK2DwfWl4eIU7y3koPBKUYxrijtu0tL8zlpG4oDPXJwsiRSV1hjAOE7hxT10Vi3qcJALCw==",
+        "length": 101192938
+      },
+      "deltas": [
+        {
+          "from": 43,
+          "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d44/ZaritalkCopyCheck-d43-d44.delta",
+          "edSignature": "JZ0KLF+LL9xPCnebjGVunoqWUUtia4TXR1OaFtVWLJQNA36EAbOaRlLyIwqWuN0uZHTIowX4fa8NkpIZ3pcdAw==",
+          "length": 562838
+        }
+      ],
+      "appSubmission": "d1607a00-6f2b-43dd-90b1-2b9847b992e5"
+    },
     {
       "deployNumber": 43,
       "version": "0.5.0-poc.41",
