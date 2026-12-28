@@ -1,8 +1,30 @@
 {
   "schemaVersion": 1,
-  "lastDeploy": 45,
+  "lastDeploy": 46,
   "criticalFloor": null,
   "items": [
+    {
+      "deployNumber": 46,
+      "version": "0.5.0-poc.44",
+      "revision": "120b6418aa0256f5d59c04208e350c9e7f63a53b",
+      "notes": "설정 → 실험실에서 ‘입력 중 AI 검사’를 켤 수 있어요. 기본은 꺼짐이며, 회사 AI Hub 연결과 별도 전송 동의가 필요해요. 문구를 고치고 잠시 기다리면 빨간 밑줄이 나타나요. 밑줄을 우클릭해 제안을 고른 부분만 바뀌어요.",
+      "channel": "beta",
+      "publishedAt": "2026-12-28T09:04:24.142Z",
+      "archive": {
+        "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d46/ZaritalkCopyCheck-d46.zip",
+        "edSignature": "rVF3jMhLwv+ZvlsdMFV76eHQ10DG9v38YrquSavLyzSQxgX/qtOh24IMsHZ+qjI4VyHbIM+ZhCTSyuOhxdFdAw==",
+        "length": 101204654
+      },
+      "deltas": [
+        {
+          "from": 45,
+          "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d46/ZaritalkCopyCheck-d45-d46.delta",
+          "edSignature": "KATEZlIw1Eh1orz7y+KPFJfoWGsk12JtCRNZknDyZEY0swW+mkFYNr8c9wriuVimcjEaxTpHr40USvOItQGSDA==",
+          "length": 65478
+        }
+      ],
+      "appSubmission": "f9d0c191-f6c8-4d2d-b573-23b048690996"
+    },
     {
       "deployNumber": 45,
       "version": "0.5.0-poc.43",

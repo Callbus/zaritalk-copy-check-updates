@@ -3,6 +3,19 @@
   <channel>
     <title>자리톡 맞춤법 검사기</title>
     <item>
+      <title>v44</title>
+      <pubDate>Mon, 28 Dec 2026 09:04:24 GMT</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-poc.44</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[설정 → 실험실에서 ‘입력 중 AI 검사’를 켤 수 있어요. 기본은 꺼짐이며, 회사 AI Hub 연결과 별도 전송 동의가 필요해요. 문구를 고치고 잠시 기다리면 빨간 밑줄이 나타나요. 밑줄을 우클릭해 제안을 고른 부분만 바뀌어요.]]></description>
+      <enclosure url="https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d46/ZaritalkCopyCheck-d46.zip" length="101204654" type="application/octet-stream" sparkle:edSignature="rVF3jMhLwv+ZvlsdMFV76eHQ10DG9v38YrquSavLyzSQxgX/qtOh24IMsHZ+qjI4VyHbIM+ZhCTSyuOhxdFdAw=="/>
+      <sparkle:deltas>
+        <enclosure url="https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d46/ZaritalkCopyCheck-d45-d46.delta" sparkle:deltaFrom="45" length="65478" type="application/octet-stream" sparkle:edSignature="KATEZlIw1Eh1orz7y+KPFJfoWGsk12JtCRNZknDyZEY0swW+mkFYNr8c9wriuVimcjEaxTpHr40USvOItQGSDA=="/>
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>v43</title>
       <pubDate>Mon, 28 Dec 2026 03:15:01 GMT</pubDate>
       <sparkle:version>45</sparkle:version>
