@@ -3,6 +3,19 @@
   <channel>
     <title>자리톡 맞춤법 검사기</title>
     <item>
+      <title>v43</title>
+      <pubDate>Mon, 28 Dec 2026 03:15:01 GMT</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-poc.43</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[설정 → 실험실에서 ‘입력 중 맞춤법 검사’와 ‘새 검수 방식’을 따로 켤 수 있어요. 두 기능은 처음에는 꺼져 있어요. 입력 중 검사를 켜면 빨간 밑줄에서 교정 후보를 직접 고를 수 있어요. 새 검수 방식에서는 제안이 있는 레이어가 선택되고 검사기 체크박스는 비어 있어요.]]></description>
+      <enclosure url="https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d45/ZaritalkCopyCheck-d45.zip" length="101197326" type="application/octet-stream" sparkle:edSignature="vbb0WwYsSLMYCLaNaId3Cxa6sTOoEHDQkHyN8d36eyMXWLDoXVTd1FDz9glb264UKDL42qYjNRKjIMzJni5/Cg=="/>
+      <sparkle:deltas>
+        <enclosure url="https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d45/ZaritalkCopyCheck-d44-d45.delta" sparkle:deltaFrom="44" length="59506" type="application/octet-stream" sparkle:edSignature="T/QuFT9s5fLiOsdUQ/dhhf1Rk7PkRJNg+e4fDN9rdhnDqNXGLo1C8pL/ngU890LfqRTOOVzxiRAAUGLUL1hDBg=="/>
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>v42</title>
       <pubDate>Thu, 17 Dec 2026 00:44:48 GMT</pubDate>
       <sparkle:version>44</sparkle:version>

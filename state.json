@@ -1,8 +1,30 @@
 {
   "schemaVersion": 1,
-  "lastDeploy": 44,
+  "lastDeploy": 45,
   "criticalFloor": null,
   "items": [
+    {
+      "deployNumber": 45,
+      "version": "0.5.0-poc.43",
+      "revision": "2d240eea2e6b279add00d9227c7a9f33f56c059d",
+      "notes": "설정 → 실험실에서 ‘입력 중 맞춤법 검사’와 ‘새 검수 방식’을 따로 켤 수 있어요. 두 기능은 처음에는 꺼져 있어요. 입력 중 검사를 켜면 빨간 밑줄에서 교정 후보를 직접 고를 수 있어요. 새 검수 방식에서는 제안이 있는 레이어가 선택되고 검사기 체크박스는 비어 있어요.",
+      "channel": "beta",
+      "publishedAt": "2026-12-28T03:15:01.255Z",
+      "archive": {
+        "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d45/ZaritalkCopyCheck-d45.zip",
+        "edSignature": "vbb0WwYsSLMYCLaNaId3Cxa6sTOoEHDQkHyN8d36eyMXWLDoXVTd1FDz9glb264UKDL42qYjNRKjIMzJni5/Cg==",
+        "length": 101197326
+      },
+      "deltas": [
+        {
+          "from": 44,
+          "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d45/ZaritalkCopyCheck-d44-d45.delta",
+          "edSignature": "T/QuFT9s5fLiOsdUQ/dhhf1Rk7PkRJNg+e4fDN9rdhnDqNXGLo1C8pL/ngU890LfqRTOOVzxiRAAUGLUL1hDBg==",
+          "length": 59506
+        }
+      ],
+      "appSubmission": "063bd04c-d16f-414f-aea0-be8239b3c517"
+    },
     {
       "deployNumber": 44,
       "version": "0.5.0-poc.42",
