@@ -1,8 +1,30 @@
 {
   "schemaVersion": 1,
-  "lastDeploy": 46,
+  "lastDeploy": 47,
   "criticalFloor": null,
   "items": [
+    {
+      "deployNumber": 47,
+      "version": "0.5.0-poc.45",
+      "revision": "dd6a237e576f0fbe3ffb78f7a7c4bc693d3b301c",
+      "notes": "설정 → 검사 예외에서 허용할 표현을 추가하거나 지울 수 있어요. 입력 중 AI 검사를 켜 두셨다면 이제 더블클릭해 편집을 시작할 때도 글 상자 전체와 그 안에 있는 예외 문구가 회사 AI Hub를 거쳐 Anthropic에 전송될 수 있어요. 레이어만 선택하면 전송하지 않아요. 같은 문구는 최근 검사 결과를 재사용해요. 빨간 밑줄을 우클릭해 고른 부분만 바뀌어요. 설정 → 실험실에서 검사를 끌 수 있어요.",
+      "channel": "beta",
+      "publishedAt": "2026-12-30T09:33:22.916Z",
+      "archive": {
+        "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d47/ZaritalkCopyCheck-d47.zip",
+        "edSignature": "hd/TYoxI2cVFv0uzDwOTUMgqIeuC9igErRBrjHszMjVYGcW5AhTjJJq5QdP6AKpSWWtFFFwEHT4jzAm09VF6BA==",
+        "length": 101207395
+      },
+      "deltas": [
+        {
+          "from": 46,
+          "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d47/ZaritalkCopyCheck-d46-d47.delta",
+          "edSignature": "HX1muuHgZ0WH3S8WQMczF4vD+DHx8iIZhpxf2VwToxQ8izWcUSxte37SmbDxrQDTiah4k6qQGsBc8InEeDu9Cw==",
+          "length": 58726
+        }
+      ],
+      "appSubmission": "caca49b3-7aa9-4caa-b4c8-a51819f35168"
+    },
     {
       "deployNumber": 46,
       "version": "0.5.0-poc.44",
