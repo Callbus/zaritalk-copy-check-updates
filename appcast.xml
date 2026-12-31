@@ -3,6 +3,19 @@
   <channel>
     <title>자리톡 맞춤법 검사기</title>
     <item>
+      <title>v46</title>
+      <pubDate>Thu, 31 Dec 2026 01:57:57 GMT</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-poc.46</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[설정 → 실험실에서 ‘직전 문구 자동 수정’을 켤 수 있어요. 처음에는 꺼져 있어요. 문구를 입력하고 밑줄이 뜬 뒤 다른 글 상자를 편집하면 방금 쓴 부분의 띄어쓰기나 짧은 오타를 고쳐요. 하단 알림에서 ‘되돌리기’를 누를 수 있어요.]]></description>
+      <enclosure url="https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d48/ZaritalkCopyCheck-d48.zip" length="101221655" type="application/octet-stream" sparkle:edSignature="qtg+EwjjIPdnrkwmEsdTQ6aoqd0Qn7uREMozoV4zr0i3h0zK6qFgMoK5s/nfxTu8AsWLO8YhCmRee5dlz2xbCw=="/>
+      <sparkle:deltas>
+        <enclosure url="https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d48/ZaritalkCopyCheck-d47-d48.delta" sparkle:deltaFrom="47" length="284474" type="application/octet-stream" sparkle:edSignature="LBn54b0duLNMaoYJMFfTRV+QDBWTtSTzF3ZPWmrxzV6nosM1ZOj70fVeC1mpKgu2BYm3j8LLeP5DENi1woL7Cg=="/>
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>v45</title>
       <pubDate>Wed, 30 Dec 2026 09:33:22 GMT</pubDate>
       <sparkle:version>47</sparkle:version>

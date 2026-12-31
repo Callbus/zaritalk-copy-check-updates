@@ -1,8 +1,30 @@
 {
   "schemaVersion": 1,
-  "lastDeploy": 47,
+  "lastDeploy": 48,
   "criticalFloor": null,
   "items": [
+    {
+      "deployNumber": 48,
+      "version": "0.5.0-poc.46",
+      "revision": "368eeed539b35cc360ebe61f36cbc060535aa62c",
+      "notes": "설정 → 실험실에서 ‘직전 문구 자동 수정’을 켤 수 있어요. 처음에는 꺼져 있어요. 문구를 입력하고 밑줄이 뜬 뒤 다른 글 상자를 편집하면 방금 쓴 부분의 띄어쓰기나 짧은 오타를 고쳐요. 하단 알림에서 ‘되돌리기’를 누를 수 있어요.",
+      "channel": "beta",
+      "publishedAt": "2026-12-31T01:57:57.535Z",
+      "archive": {
+        "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d48/ZaritalkCopyCheck-d48.zip",
+        "edSignature": "qtg+EwjjIPdnrkwmEsdTQ6aoqd0Qn7uREMozoV4zr0i3h0zK6qFgMoK5s/nfxTu8AsWLO8YhCmRee5dlz2xbCw==",
+        "length": 101221655
+      },
+      "deltas": [
+        {
+          "from": 47,
+          "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d48/ZaritalkCopyCheck-d47-d48.delta",
+          "edSignature": "LBn54b0duLNMaoYJMFfTRV+QDBWTtSTzF3ZPWmrxzV6nosM1ZOj70fVeC1mpKgu2BYm3j8LLeP5DENi1woL7Cg==",
+          "length": 284474
+        }
+      ],
+      "appSubmission": "59f6fa5e-ae9c-442e-af8b-b3c49ab0c72a"
+    },
     {
       "deployNumber": 47,
       "version": "0.5.0-poc.45",
