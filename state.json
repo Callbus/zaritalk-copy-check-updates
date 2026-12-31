@@ -8,7 +8,7 @@
       "version": "0.5.0-poc.47",
       "revision": "325309abdd4fb35fe6acf9c9807c3c963b6efa31",
       "notes": "설정 → 실험실에 ‘직전 문구 자동 수정’이 생겼어요. 처음에는 꺼져 있어요. 켜고 검사 창을 닫은 뒤 문구를 입력해 보세요. 밑줄이 뜨고 30초 안에 같은 페이지의 다른 글 상자를 편집하면 방금 쓴 부분의 띄어쓰기나 짧은 오타를 고쳐요. 하단 알림에서 6초 안에 되돌릴 수 있어요. Figma를 다시 열었을 때 단축키를 눌러야 자동 수정이 재개되던 문제도 고쳤어요.",
-      "channel": "beta",
+      "channel": null,
       "publishedAt": "2026-12-31T02:45:11.157Z",
       "archive": {
         "url": "https://github.com/Callbus/zaritalk-copy-check-updates/releases/download/d49/ZaritalkCopyCheck-d49.zip",
